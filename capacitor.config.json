@@ -1,0 +1,8 @@
+{
+  "appId": "com.skillproof.ai",
+  "appName": "SkillProof AI",
+  "webDir": "www",
+  "backgroundColor": "#FAF7FF",
+  "android": { "allowMixedContent": false },
+  "server": { "androidScheme": "https" }
+}
